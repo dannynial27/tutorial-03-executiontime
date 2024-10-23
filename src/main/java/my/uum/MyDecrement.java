@@ -1,5 +1,7 @@
 package my.uum;
 
+import my.uum.SharedNumber;
+
 // File path: src/main/java/my/uum/MyDecrement.java
 public class MyDecrement extends Thread {
     private SharedNumber sharedNumber;
