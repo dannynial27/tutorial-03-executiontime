@@ -1,4 +1,6 @@
 package my.uum;
+import my.uum.SharedNumber;
+
 // File path: src/main/java/my/uum/MyIncrement.java
 
 public class MyIncrement extends Thread {
