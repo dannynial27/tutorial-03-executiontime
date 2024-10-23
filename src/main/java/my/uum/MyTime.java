@@ -1,4 +1,4 @@
-package org.example;
+package my.uum;
 
 import java.util.Scanner;
 import org.apache.commons.lang3.time.StopWatch;
