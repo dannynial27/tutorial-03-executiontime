@@ -1,4 +1,4 @@
-package org.example;
+package my.uum;
 
 // File path: src/main/java/my/uum/MyDecrement.java
 public class MyDecrement extends Thread {
