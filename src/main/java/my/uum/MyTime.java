@@ -1,6 +1,7 @@
 package my.uum;
 
 import java.util.Scanner;
+import my.uum.SharedNumber;
 import org.apache.commons.lang3.time.StopWatch;
 
 class SharedNumber {
