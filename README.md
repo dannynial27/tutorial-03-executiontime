@@ -1,0 +1,31 @@
+## Your Info:
+1. Matric Number:
+1. Name:
+
+## Instruction:
+
+1. Write a Java program to start __TWO (2)__ threads where:
+    * 1st thread will increment the number by 1 for x times. Create a class called MyIncrement to do this task. 
+    * 2nd thread will decrement the number by 1 for x times. Create a class called MyDecrement to do this task.
+   
+1. x is an integer number and MUST be input from the keyboard. Video --> [Java | Getting user input using 'Scanner' class](https://youtu.be/laOtr6GYXDg)
+
+1. Calculate the execution time using Apache Stopwatch. Video --> [Apache StopWatch | How to calculate Execution Time in Java](https://youtu.be/coEa48WDDno)
+
+1. The program file which has the main method should be named `MyTime.java` and place in the `src/main/java/my/uum/` folder.
+
+1. Screenshot the result and upload to this repo too.
+
+1. Watch the video to clone, add, commit and push a repository to GitHub: https://youtu.be/RXV3Yusr0SI
+
+## Example of the output
+```
+Please input x: 1000
+
+Total: xxx
+Execution Time: xxx millisedonds
+```
+
+## Your Output/Result
+
+
